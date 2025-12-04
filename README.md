@@ -1,7 +1,7 @@
 # DetectDee
 <font color="red">*Disclaimer: This article and this tool are for technical discussion and sharing only. Illegal use is strictly prohibited.</font>
 
-DetectDee: Hunt down social media accounts by **username, email or phone** across [social networks](site.md)
+DetectDee: Hunt down social media accounts by **brittanyp0725** across [social networks](site.md)
 ![example.gif](https://s2.loli.net/2023/05/28/gpxRJqvWr21Ifmh.gif)
 ![screen.jpg](https://s2.loli.net/2023/05/13/XzV4EGKrbkURHQg.jpg)
 ## Feat
